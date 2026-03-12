@@ -9,7 +9,7 @@
 
 <h2>게시판 목록</h2>
 
-<a href="/board/write">글 작성</a>
+<a href="/post/insert">글 작성</a>
 
 <table border="1">
 
@@ -19,15 +19,15 @@
 <th>작성자</th>
 </tr>
 
-<tr th:each="board : ${list}">
-<td th:text="${board.id}"></td>
+<tr th:each="post : ${list}">
+<td th:text="${post.id}"></td>
 
 <td>
-<a th:href="@{/board/detail/{id}(id=${board.id})}"
-th:text="${board.title}"></a>
+<a th:href="@{/post/read/{id}(id=${post.id})}"
+th:text="${post.title}"></a>
 </td>
 
-<td th:text="${board.writer}"></td>
+<td th:text="${post.writer}"></td>
 
 </tr>
 
@@ -37,11 +37,11 @@ th:text="${board.title}"></a>
 
 <div>
 
-<a th:href="@{/board/list(page=${page-1})}">이전</a>
+<a th:href="@{/post/index(page=${page-1})}">이전</a>
 
 <span th:text="${page}"></span>
 
-<a th:href="@{/board/list(page=${page+1})}">다음</a>
+<a th:href="@{/post/index(page=${page+1})}">다음</a>
 
 </div>
 

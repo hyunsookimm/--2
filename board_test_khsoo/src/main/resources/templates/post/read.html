@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>게시글 상세</title>
+</head>
+<body>
+
+<h2>게시글 상세</h2>
+
+<p>번호 : <span th:text="${post.id}"></span></p>
+<p>제목 : <span th:text="${post.title}"></span></p>
+<p>작성자 : <span th:text="${post.writer}"></span></p>
+<p>내용 : <span th:text="${post.content}"></span></p>
+
+<a th:href="@{/post/update/{id}(id=${post.id})}">수정</a>
+<a th:href="@{/post/delete/{id}(id=${post.id})}">삭제</a>
+<a href="/post/index">목록</a>
+
+</body>
+</html>

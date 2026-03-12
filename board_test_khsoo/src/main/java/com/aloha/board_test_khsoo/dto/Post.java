@@ -5,7 +5,7 @@ import lombok.Setter;
 
 @Getter
 @Setter
-public class Board {
+public class Post {
 
     private int id;
     private String title;

@@ -2,7 +2,7 @@
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 
-<mapper namespace="com.aloha.board_test_khsoo.mapper.BoardMapper">
+<mapper namespace="com.aloha.board_test_khsoo.mapper.PostMapper">
 
     <!-- 게시글 등록 -->
     <insert id="insertBoard">
@@ -11,7 +11,7 @@
     </insert>
 
     <!-- 게시글 목록 -->
-    <select id="selectBoardList" resultType="com.aloha.board_test_khsoo.dto.Board">
+    <select id="selectBoardList" resultType="com.aloha.board_test_khsoo.dto.Post">
         SELECT *
         FROM board
         ORDER BY id DESC
@@ -19,7 +19,7 @@
     </select>
 
     <!-- 게시글 조회 -->
-    <select id="selectBoard" resultType="com.aloha.board_test_khsoo.dto.Board">
+    <select id="selectBoard" resultType="com.aloha.board_test_khsoo.dto.Post">
         SELECT *
         FROM board
         WHERE id = #{id}

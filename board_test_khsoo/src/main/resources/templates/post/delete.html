@@ -11,21 +11,21 @@
 
 <div>
 번호 :
-<span th:text="${board.id}"></span>
+<span th:text="${post.id}"></span>
 </div>
 
 <br>
 
 <div>
 제목 :
-<span th:text="${board.title}"></span>
+<span th:text="${post.title}"></span>
 </div>
 
 <br>
 
 <div>
 작성자 :
-<span th:text="${board.writer}"></span>
+<span th:text="${post.writer}"></span>
 </div>
 
 <br>
@@ -33,16 +33,16 @@
 <div>
 내용
 <br>
-<p th:text="${board.content}"></p>
+<p th:text="${post.content}"></p>
 </div>
 
 <br>
 
-<a th:href="@{/board/edit/{id}(id=${board.id})}">수정</a>
+<a th:href="@{/post/update/{id}(id=${post.id})}">수정</a>
 
-<a th:href="@{/board/delete/{id}(id=${board.id})}">삭제</a>
+<a th:href="@{/post/delete/{id}(id=${post.id})}">삭제</a>
 
-<a href="/board/list">목록</a>
+<a href="/post/index">목록</a>
 
 </body>
 </html>
